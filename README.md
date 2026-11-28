@@ -30,49 +30,60 @@ them into things that actually work.
 
 🎓 I'm a Computer Science student at **SRM Institute of Science and Technology**.
 
-I enjoy working across different parts of technology — sometimes it's
-analyzing data, sometimes building an application, and sometimes figuring out
-how to turn an idea into a useful product.
+I enjoy working across different parts of technology — analyzing data, training models, building resilient backends, and figuring out how to turn complex ideas into useful products.
 
 I'm particularly interested in:
 
-- 🤖 AI & Machine Learning
-- 📊 Data & Analytics
-- 💻 Software Development
-- 📈 Products & Fintech
+- 🤖 AI & Machine Learning Systems
+- 🛡️ Cybersecurity & Threat Detection
+- 📊 Data Engineering & Analytics
+- 💻 Distributed Systems & Software Development
 - 🧩 Solving real-world problems
 
 I learn best by **building things**, which is why most of what you'll find here
-comes from projects, hackathons, experiments, and things I've wanted to
-understand better.
+comes from projects, research experiments, hackathons, and open source.
+
+---
+
+## 🚀 Featured Projects
+
+* **[ForgeAI](https://github.com/vaishnavisingh095/forgeai)** — Autonomous AI agent factory that compiles raw briefs into declarative agents, creates synthetic eval suites, and tests prompts with a bias-defended judge.  
+  > 🌐 **[Live Demo](https://forgeai-b9tw868nacubth8dcd68dy.streamlit.app/)**
+
+* **[LogPulse](https://github.com/vaishnavisingh095/logpulse-anomaly-detection-pipeline)** — End-to-end security log analysis pipeline combining MITRE ATT&CK heuristics with an Unsupervised Isolation Forest ML detector and a real-time SOC dashboard.  
+  > 🌐 **[Live SOC Dashboard](https://logpulse-soc.streamlit.app/)**
+
+* **[Adaptive FHSS ML](https://github.com/vaishnavisingh095/ultrasonic-fhss-adaptive-ml)** — Wireless anti-jamming communication system using real-time ML classifiers to dynamically detect and evade malicious ultrasonic spectrum interference.
+
+* **[Lenden](https://github.com/vaishnavisingh095/lenden)** — Voice-first AI credit ledger and khatabook for MSMEs to track B2B customer credit without manual typing.  
+  > 🌐 **[Live Demo](https://lenden-omega.vercel.app/)**
+
+* **[ReachInbox Email Scheduler](https://github.com/vaishnavisingh095/reachinbox-email-scheduler)** — Distributed asynchronous email dispatch and queue processing engine built with BullMQ, Redis, and TypeScript.
+
+---
+
+## 🌟 Open Source Contributions
+
+* **[LiteLLM (BerriAI/litellm)](https://github.com/BerriAI/litellm)** *(20k+ ⭐)* — Core AI gateway proxying 100+ LLMs. Authored PR [#54948](https://github.com/BerriAI/litellm/pull/54948) ensuring Agent-to-Agent (A2A) v1.0 protocol specification compliance for `httpAuthSecurityScheme` alongside regression test suites.
 
 ---
 
 ## 🧰 What I Work With
 
-**Languages**
+**Languages**  
+Python · Java · JavaScript · TypeScript · SQL · C++
 
-Python · Java · JavaScript · TypeScript · SQL
+**AI & Data Science**  
+Scikit-Learn · Isolation Forest · Pandas · NumPy · LiteLLM · Prompt Optimization · Jupyter
 
-**Data & AI**
+**Web & Backend**  
+Next.js · React · Node.js · Express · REST APIs · WebSockets · Streamlit
 
-Pandas · NumPy · Scikit-learn · Jupyter
+**Databases & Infrastructure**  
+PostgreSQL · MySQL · SQLite · Redis (BullMQ) · Git · GitHub
 
-**Development**
-
-React · Node.js · Express · REST APIs
-
-**Databases**
-
-PostgreSQL · MySQL
-
-**Analytics**
-
-Power BI · DAX · Excel
-
-**Tools**
-
-Git · GitHub · VS Code
+**Analytics & Visualization**  
+Power BI · DAX · Plotly · Excel
 
 ---
 
@@ -80,12 +91,11 @@ Git · GitHub · VS Code
 
 I'm currently exploring:
 
-- PySpark & distributed data processing
-- Hadoop / HDFS
-- Machine Learning fundamentals
-- AI-powered applications
-- Better software architecture
+- Scalable AI/ML systems and autonomous agent evaluation frameworks
+- Real-time data streaming & distributed processing
+- Advanced software architecture & microservices patterns
 
+---
 
 ## 💭 What I'm Up To
 
@@ -98,6 +108,5 @@ Always happy to learn something new or collaborate on an interesting idea.
 
 ## 📫 Let's Connect
 
-**Email:** [vaishnavisingh7989@gmail.com](mailto:vaishnavisingh7989@gmail.com)
-
+**Email:** [vaishnavisingh7989@gmail.com](mailto:vaishnavisingh7989@gmail.com)  
 **LinkedIn:** [vaishnavisingh0](https://www.linkedin.com/in/vaishnavisingh0/)
