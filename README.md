@@ -106,7 +106,7 @@ Always happy to learn something new or collaborate on an interesting idea.
 
 ---
 
-## 📫 Let's Connectt
+## 📫 Let's Connect
 
 **Email:** [vaishnavisingh7989@gmail.com](mailto:vaishnavisingh7989@gmail.com)  
 **LinkedIn:** [vaishnavisingh0](https://www.linkedin.com/in/vaishnavisingh0/)
