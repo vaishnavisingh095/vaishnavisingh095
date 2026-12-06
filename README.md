@@ -2,12 +2,14 @@
 
 # Hey, I'm Vaishnavi 👋
 
-### CS Student • Builder • Curious about Data, AI & Products
+### CS Student • Builder • Software, Data & Applied AI
 
-I like taking interesting problems, experimenting with ideas, and turning
-them into things that actually work.
+I enjoy taking complex problems, experimenting with ideas, and turning them into reliable, shipped software.
 
 <p>
+<a href="https://vaishnavisingh095.github.io/vaishnavi-portfolio/">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
 <a href="https://www.linkedin.com/in/vaishnavisingh0/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -40,8 +42,7 @@ I'm particularly interested in:
 - 💻 Distributed Systems & Software Development
 - 🧩 Solving real-world problems
 
-I learn best by **building things**, which is why most of what you'll find here
-comes from projects, research experiments, hackathons, and open source.
+I learn best by **building things**, which is why most of what you'll find here comes from production-style projects, research experiments, hackathons, and open source.
 
 ---
 
@@ -53,18 +54,24 @@ comes from projects, research experiments, hackathons, and open source.
 * **[LogPulse](https://github.com/vaishnavisingh095/logpulse-anomaly-detection-pipeline)** — End-to-end security log analysis pipeline combining MITRE ATT&CK heuristics with an Unsupervised Isolation Forest ML detector and a real-time SOC dashboard.  
   > 🌐 **[Live SOC Dashboard](https://logpulse-soc.streamlit.app/)**
 
-* **[Adaptive FHSS ML](https://github.com/vaishnavisingh095/ultrasonic-fhss-adaptive-ml)** — Wireless anti-jamming communication system using real-time ML classifiers to dynamically detect and evade malicious ultrasonic spectrum interference.
-
-* **[Lenden](https://github.com/vaishnavisingh095/lenden)** — Voice-first AI credit ledger and khatabook for MSMEs to track B2B customer credit without manual typing.  
+* **[Lenden](https://github.com/vaishnavisingh095/lenden)** — Voice-first AI credit ledger and khatabook for MSMEs to track B2B customer credit without manual typing. Built with Sarvam AI.  
   > 🌐 **[Live Demo](https://lenden-omega.vercel.app/)**
 
+* **[Adaptive FHSS ML](https://github.com/vaishnavisingh095/ultrasonic-fhss-adaptive-ml)** — Wireless anti-jamming communication system using real-time ML classifiers to dynamically detect and evade malicious ultrasonic spectrum interference.
+
 * **[ReachInbox Email Scheduler](https://github.com/vaishnavisingh095/reachinbox-email-scheduler)** — Distributed asynchronous email dispatch and queue processing engine built with BullMQ, Redis, and TypeScript.
+
+* **[Razorpay Pricing Strategy Case Study](https://github.com/vaishnavisingh095/Razorpay-Pricing-Strategy-Case-Study)** — End-to-end product analytics pricing case study featuring SQL hypothesis testing, Kaplan-Meier survival analysis, DiD elasticity, and CUPED A/B testing.
 
 ---
 
 ## 🌟 Open Source Contributions
 
-* **[LiteLLM (BerriAI/litellm)](https://github.com/BerriAI/litellm)** *(20k+ ⭐)* — Core AI gateway proxying 100+ LLMs. Authored PR [#54948](https://github.com/BerriAI/litellm/pull/54948) ensuring Agent-to-Agent (A2A) v1.0 protocol specification compliance for `httpAuthSecurityScheme` alongside regression test suites.
+* **[LiteLLM (BerriAI/litellm)](https://github.com/BerriAI/litellm)** — Core AI gateway proxying 100+ LLMs.
+  * PR [#54948](https://github.com/BerriAI/litellm/pull/54948): A2A v1.0 specification compliance for `httpAuthSecurityScheme` with regression tests.
+  * PR [#56681](https://github.com/BerriAI/litellm/pull/56681): Opt-in per-deployment flattening of Claude Code tool blocks for non-native Anthropic `/v1/messages` backends.
+* **[Clipy (clipy-recorder/clipy)](https://github.com/clipy-recorder/clipy)** — AI-native screen recorder.
+  * PR [#1009](https://github.com/clipy-recorder/clipy/pull/1009): Added non-Latin sentence-ending punctuation support across TypeScript and Rust transcript chunking.
 
 ---
 
@@ -99,14 +106,12 @@ I'm currently exploring:
 
 ## 💭 What I'm Up To
 
-Currently balancing college, projects, hackathons, interview preparation,
-and way too many tabs open at once. 😭
-
-Always happy to learn something new or collaborate on an interesting idea.
+Currently balancing coursework, systems & AI projects, hackathons, and open-source contributions. Always happy to collaborate on interesting engineering problems.
 
 ---
 
 ## 📫 Let's Connect
 
+**Portfolio:** [vaishnavisingh095.github.io/vaishnavi-portfolio](https://vaishnavisingh095.github.io/vaishnavi-portfolio/)  
 **Email:** [vaishnavisingh7989@gmail.com](mailto:vaishnavisingh7989@gmail.com)  
 **LinkedIn:** [vaishnavisingh0](https://www.linkedin.com/in/vaishnavisingh0/)
