@@ -71,7 +71,7 @@ I learn best by **building things**, which is why most of what you'll find here 
   * PR [#54948](https://github.com/BerriAI/litellm/pull/54948): A2A v1.0 specification compliance for `httpAuthSecurityScheme` with regression tests.
   * PR [#56681](https://github.com/BerriAI/litellm/pull/56681): Opt-in per-deployment flattening of Claude Code tool blocks for non-native Anthropic `/v1/messages` backends.
 * **[Clipy (clipy-recorder/clipy)](https://github.com/clipy-recorder/clipy)** — AI-native screen recorder.
-  * PR [#1009](https://github.com/clipy-recorder/clipy/pull/1009): Added non-Latin sentence-ending punctuation support across TypeScript and Rust transcript chunking.
+  * PR [#1009](https://github.com/clipy-recorder/clipy/pull/1009) *(Merged)*: Added non-Latin sentence-ending punctuation support across TypeScript and Rust transcript chunking.
 
 ---
 
