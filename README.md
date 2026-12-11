@@ -94,7 +94,7 @@ Power BI · DAX · Plotly · Excel
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Currently Learnings
 
 I'm currently exploring:
 
