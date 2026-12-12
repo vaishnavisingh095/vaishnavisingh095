@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Vaishnavi 👋
+# Hey, I'm Vaishnavi
 
 ### CS Student • Builder • Software, Data & Applied AI
 
@@ -28,7 +28,6 @@ I enjoy taking complex problems, experimenting with ideas, and turning them into
 
 ---
 
-
 ## About Me
 
 I'm a Computer Science student at SRM Institute of Science and Technology, graduating in 2027. I enjoy building software, exploring how systems work, and solving problems through a mix of engineering and analytical thinking.
@@ -39,26 +38,26 @@ I also enjoy contributing to open-source projects and learning by building thing
 
 ---
 
-## 🚀 Featured Projects
-
-* **[ForgeAI](https://github.com/vaishnavisingh095/forgeai)** — Autonomous AI agent factory that compiles raw briefs into declarative agents, creates synthetic eval suites, and tests prompts with a bias-defended judge.  
-  > 🌐 **[Live Demo](https://forgeai-b9tw868nacubth8dcd68dy.streamlit.app/)**
-
-* **[LogPulse](https://github.com/vaishnavisingh095/logpulse-anomaly-detection-pipeline)** — End-to-end security log analysis pipeline combining MITRE ATT&CK heuristics with an Unsupervised Isolation Forest ML detector and a real-time SOC dashboard.  
-  > 🌐 **[Live SOC Dashboard](https://logpulse-soc.streamlit.app/)**
+## Featured Projects
 
 * **[Lenden](https://github.com/vaishnavisingh095/lenden)** — Voice-first AI credit ledger and khatabook for MSMEs to track B2B customer credit without manual typing. Built with Sarvam AI.  
-  > 🌐 **[Live Demo](https://lenden-omega.vercel.app/)**
-
-* **[Adaptive FHSS ML](https://github.com/vaishnavisingh095/ultrasonic-fhss-adaptive-ml)** — Wireless anti-jamming communication system using real-time ML classifiers to dynamically detect and evade malicious ultrasonic spectrum interference.
+  > **[Live Demo](https://lenden-omega.vercel.app/)**
 
 * **[ReachInbox Email Scheduler](https://github.com/vaishnavisingh095/reachinbox-email-scheduler)** — Distributed asynchronous email dispatch and queue processing engine built with BullMQ, Redis, and TypeScript.
 
+* **[ForgeAI](https://github.com/vaishnavisingh095/forgeai)** — Autonomous AI agent factory that compiles raw briefs into declarative agents, creates synthetic eval suites, and tests prompts with a bias-defended judge.  
+  > **[Live Demo](https://forgeai-b9tw868nacubth8dcd68dy.streamlit.app/)**
+
+* **[LogPulse](https://github.com/vaishnavisingh095/logpulse-anomaly-detection-pipeline)** — End-to-end security log analysis pipeline combining MITRE ATT&CK heuristics with an Unsupervised Isolation Forest ML detector and a real-time SOC dashboard.  
+  > **[Live SOC Dashboard](https://logpulse-soc.streamlit.app/)**
+
 * **[Razorpay Pricing Strategy Case Study](https://github.com/vaishnavisingh095/Razorpay-Pricing-Strategy-Case-Study)** — End-to-end product analytics pricing case study featuring SQL hypothesis testing, Kaplan-Meier survival analysis, DiD elasticity, and CUPED A/B testing.
+
+* **[Adaptive FHSS ML](https://github.com/vaishnavisingh095/ultrasonic-fhss-adaptive-ml)** — Wireless anti-jamming communication system using real-time ML classifiers to dynamically detect and evade malicious ultrasonic spectrum interference.
 
 ---
 
-## 🌟 Open Source Contributions
+## Open Source Contributions
 
 * **[LiteLLM (BerriAI/litellm)](https://github.com/BerriAI/litellm)** — Core AI gateway proxying 100+ LLMs.
   * PR [#54948](https://github.com/BerriAI/litellm/pull/54948): A2A v1.0 specification compliance for `httpAuthSecurityScheme` with regression tests.
@@ -68,7 +67,7 @@ I also enjoy contributing to open-source projects and learning by building thing
 
 ---
 
-## 🧰 What I Work With
+## What I Work With
 
 **Languages**  
 Python · Java · JavaScript · TypeScript · SQL · C++
@@ -87,23 +86,15 @@ Power BI · DAX · Plotly · Excel
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
-I'm currently exploring:
-
-- Scalable AI/ML systems and autonomous agent evaluation frameworks
-- Real-time data streaming & distributed processing
-- Advanced software architecture & microservices patterns
+- Designing scalable backend services and distributed systems
+- Building and evaluating reliable AI/ML applications
+- Working with asynchronous processing and data-intensive systems
 
 ---
 
-## 💭 What I'm Up To
-
-Currently balancing coursework, systems & AI projects, hackathons, and open-source contributions. Always happy to collaborate on interesting engineering problems.
-
----
-
-## 📫 Let's Connect
+## Let's Connect
 
 **Portfolio:** [vaishnavisingh095.github.io/vaishnavi-portfolio](https://vaishnavisingh095.github.io/vaishnavi-portfolio/)  
 **Email:** [vaishnavisingh7989@gmail.com](mailto:vaishnavisingh7989@gmail.com)  
