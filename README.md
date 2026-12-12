@@ -28,21 +28,14 @@ I enjoy taking complex problems, experimenting with ideas, and turning them into
 
 ---
 
-## 👋 About Me
 
-🎓 I'm a Computer Science student at **SRM Institute of Science and Technology**.
+## About Me
 
-I enjoy working across different parts of technology — analyzing data, training models, building resilient backends, and figuring out how to turn complex ideas into useful products.
+I'm a Computer Science student at SRM Institute of Science and Technology, graduating in 2027. I enjoy building software, exploring how systems work, and solving problems through a mix of engineering and analytical thinking.
 
-I'm particularly interested in:
+My interests lie in backend development, AI/ML systems, data analytics, and cybersecurity. I like working across the stack — from designing APIs and working with databases to experimenting with models and turning ideas into practical applications.
 
-- 🤖 AI & Machine Learning Systems
-- 🛡️ Cybersecurity & Threat Detection
-- 📊 Data Engineering & Analytics
-- 💻 Distributed Systems & Software Development
-- 🧩 Solving real-world problems
-
-I learn best by **building things**, which is why most of what you'll find here comes from production-style projects, research experiments, hackathons, and open source.
+I also enjoy contributing to open-source projects and learning by building things beyond the classroom. I'm currently focused on strengthening my software engineering fundamentals and building reliable, useful products.
 
 ---
 
