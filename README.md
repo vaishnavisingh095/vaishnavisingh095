@@ -60,8 +60,8 @@ I also enjoy contributing to open-source projects and learning by building thing
 ## Open Source Contributions
 
 * **[LiteLLM (BerriAI/litellm)](https://github.com/BerriAI/litellm)** — Core AI gateway proxying 100+ LLMs.
-  * PR [#54948](https://github.com/BerriAI/litellm/pull/54948): A2A v1.0 specification compliance for `httpAuthSecurityScheme` with regression tests.
-  * PR [#56681](https://github.com/BerriAI/litellm/pull/56681): Opt-in per-deployment flattening of Claude Code tool blocks for non-native Anthropic `/v1/messages` backends.
+  * PR [#54948](https://github.com/BerriAI/litellm/pull/54948) *(open)*: A2A v1.0 specification compliance for `httpAuthSecurityScheme` with regression tests.
+  * PR [#56681](https://github.com/BerriAI/litellm/pull/56681) *(open)*: Opt-in per-deployment flattening of Claude Code tool blocks for non-native Anthropic `/v1/messages` backends.
 * **[Clipy (clipy-recorder/clipy)](https://github.com/clipy-recorder/clipy)** — AI-native screen recorder.
   * PR [#1009](https://github.com/clipy-recorder/clipy/pull/1009) *(Merged)*: Added non-Latin sentence-ending punctuation support across TypeScript and Rust transcript chunking.
 
